@@ -1,0 +1,21 @@
+x = 300
+
+def findClosest():
+    global x
+    
+    num1 = int(input("Enter the first Number: "))
+    num2 = int(input("Enter the second Number: "))
+    num3 = int(input("Enter the third Number: "))
+    
+    a = abs(num1 - x)
+    b = abs(num2 - x)
+    c = abs(num3 - x)
+    
+    if a <= b and a <= c:
+        print("\n", num1, "is the closest number.")
+    elif b <= a and b <= c:
+        print("\n", num2, "is the closest number.")
+    else:
+        print("\n", num3, "is the closest number.")
+        
+findClosest()
